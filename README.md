@@ -2,4 +2,4 @@
 
 Clothing claims, checked before checkout. Installable web app.
 
-Live: https://spillthethread.github.io/Spill-the-thread/
+Live: https://spillthethread.github.io/
